@@ -1,0 +1,15 @@
+{
+    "model_name": "Logistic Regression",
+    "features": [
+        "age",
+        "income",
+        "employment_years",
+        "debt_to_income_ratio",
+        "num_credit_lines",
+        "late_payments",
+        "credit_utilization",
+        "loan_amount",
+        "credit_score"
+    ],
+    "model_type": "LogisticRegression"
+}
